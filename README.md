@@ -151,6 +151,3 @@ eato/
 
 
 
-## 📜 License
-
-This project was developed as part of the CS619 final project requirement at Virtual University of Pakistan. For academic use only.
